@@ -1,5 +1,9 @@
 # astrbot_plugin_bsk_browser
 
+**不再折腾 CDP，本插件分支已停止维护。推荐移步使用 [Playwright Tool](https://github.com/SmileYik/astrbot_plugin_playwright_tools) —— 一款功能更全面、支持反检测的浏览器自动化工具。**
+
+## 旧 README
+
 让 AstrBot 机器人操作你**已经登录好的真实浏览器**：打开网页、读取内容、点击按钮、填写表单、截图。
 
 > 本插件是腾讯 [BrowserSkill](https://github.com/Tencent/BrowserSkill)（命令名 `bsk`）的**第三方非官方集成**。
